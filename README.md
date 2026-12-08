@@ -73,6 +73,9 @@ plt.axis('off')
 
 <img width="503" height="492" alt="image" src="https://github.com/user-attachments/assets/686d577c-26c5-4d71-90e9-3a850c84cffc" />
 
+<img width="510" height="500" alt="image" src="https://github.com/user-attachments/assets/bce5bc8d-624c-4e7a-a541-22d79b237736" />
+
+
 # Applications
 
 # Opening
